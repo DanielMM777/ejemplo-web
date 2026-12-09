@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?xml-stylesheet href="estilohardwareCatalog.css" type="text/css"?>
+
+<hardwareCatalog>
+
+    <item id="1">
+        <tipo>Procesador</tipo>
+        <marca>Intel</marca>
+        <modelo>Core i7-9700K</modelo>
+        <especificaciones>8-Core, 3.6 GHz</especificaciones>
+    </item>
+    <item id="2">
+        <tipo>RAM</tipo>
+        <marca>Corsair</marca>
+        <modelo>VEngeance LPX 32GB</modelo>
+        <especificaciones>DDR5, 5200MHz</especificaciones>
+    </item>
+    <item id="3">
+        <tipo>Targeta Gráfica</tipo>
+        <marca>NVIDIA</marca>
+        <modelo>GeForce RTX 5040</modelo>
+        <especificaciones>10GB GDDR6X</especificaciones>
+    </item>
+    <item id="4">
+        <tipo>Disco Duro</tipo>
+        <marca>Western Digital</marca>
+        <modelo>WD Blue 1TB</modelo>
+        <especificaciones>SATA, 7200 RPM</especificaciones>
+    </item>
+    <item id="5">
+        <tipo>Placa Base</tipo>
+        <marca>ASUS</marca>
+        <modelo>ROG Strix Z390-E</modelo>
+        <especificaciones>Socket LGA1151, ATX</especificaciones>
+    </item>
+</hardwareCatalog>
