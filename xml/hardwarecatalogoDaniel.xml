@@ -1,37 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?xml-stylesheet href="estilohardwareCatalog.css" type="text/css"?>
+<?xml-stylesheet href="../css/estilohardwareCatalog.css" type="text/css"?>
+<!DOCTYPE  hardwareCatalog SYSTEM "hardwareCatalog.dtd"> 
 
 <hardwareCatalog>
 
     <item id="1">
         <tipo>Procesador</tipo>
         <marca>Intel</marca>
-        <modelo>Core i7-9700K</modelo>
-        <especificaciones>8-Core, 3.6 GHz</especificaciones>
+        <modelo>Core i7-13620H (13.ª generación)</modelo>
+        <especificaciones>10 núcleos (6P+4E), 16 hilos, hasta 4.9 GHz</especificaciones>
     </item>
     <item id="2">
         <tipo>RAM</tipo>
-        <marca>Corsair</marca>
-        <modelo>VEngeance LPX 32GB</modelo>
-        <especificaciones>DDR5, 5200MHz</especificaciones>
+        <marca>Samsung</marca>
+        <modelo>32 GB (2 × 16 GB)</modelo>
+        <especificaciones>DDR5, 5200 MT/s</especificaciones>
     </item>
     <item id="3">
-        <tipo>Targeta Gráfica</tipo>
+        <tipo>Tarjeta gráfica</tipo>
         <marca>NVIDIA</marca>
-        <modelo>GeForce RTX 5040</modelo>
-        <especificaciones>10GB GDDR6X</especificaciones>
+        <modelo>GeForce RTX 5070 Laptop GPU</modelo>
+        <especificaciones>8 GB GDDR7</especificaciones>
     </item>
     <item id="4">
-        <tipo>Disco Duro</tipo>
-        <marca>Western Digital</marca>
-        <modelo>WD Blue 1TB</modelo>
-        <especificaciones>SATA, 7200 RPM</especificaciones>
+        <tipo>Almacenamiento</tipo>
+        <marca>GIGABYTE</marca>
+        <modelo>G440E1024G, 1 TB</modelo>
+        <especificaciones>SSD NVMe</especificaciones>
     </item>
     <item id="5">
         <tipo>Placa Base</tipo>
-        <marca>ASUS</marca>
-        <modelo>ROG Strix Z390-E</modelo>
-        <especificaciones>Socket LGA1151, ATX</especificaciones>
+        <marca>GIGABYTE</marca>
+        <modelo>GAMING A16 CWH</modelo>
+        <especificaciones>Plataforma de portátil</especificaciones>
     </item>
 </hardwareCatalog>

@@ -1,0 +1,9 @@
+<!ELEMENT hardwareCatalog (item+)>
+<!ELEMENT item (tipo, marca, modelo, especificaciones)>
+
+<!ATTLIST item id ID #REQUIRED>
+
+<!ELEMENT tipo (#PCDATA)>
+<!ELEMENT marca (#PCDATA)>
+<!ELEMENT modelo (#PCDATA)>
+<!ELEMENT especificaciones (#PCDATA)>
